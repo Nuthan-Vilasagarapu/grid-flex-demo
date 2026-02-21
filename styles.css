@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.parent{
+    width: 1500px;
+    height: 1500px;
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+
+}
+.a{
+    grid-column: 1/5;
+    grid-row: 1/2;
+    background-image: url(https://tripxl.com/blog/wp-content/uploads/2025/02/Mountain-Trekking-In-India-Cover-Photo-1.jpg);
+    background-repeat: no-repeat;
+    background-size: 1500px;
+    color: rgb(240, 241, 243);
+    text-align: center;
+    padding-bottom: 70px;
+}
+.h{
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.b{
+    
+    padding: 30px 100px;
+    grid-column: 1/2;
+    grid-row: 2/3;
+}
+.c{
+   background-color: rgb(211, 205, 205);
+    grid-column: 2/5;
+    grid-row: 2/3;
+    
+}
+img{
+    padding: 50px;
+    width: 900px;
+
+}
+.d{
+
+    grid-column: 1/2;
+    grid-row: 3/5;
+    
+}
+button{
+    background-color: orange;
+    padding: 4px;
+    border-radius: 8px;
+}
+.out{
+    color: rgb(28, 28, 125);
+    font-size: 4rem;
+    grid-column: 1/2;
+    grid-row: 3/5;
+    text-align: center;
+    padding-top: 50px;
+}
+p{
+    text-align: justify;
+    font-size: medium;
+    line-height: 25px;
+}
+
+
+
+.hiking{
+    grid-column: 2/3;
+    grid-row: 3/4;
+    color: orange;
+    background-image: url(https://static.vecteezy.com/system/resources/previews/026/987/699/non_2x/single-one-line-drawing-man-with-backpack-traveller-explorer-standing-on-top-of-mountain-or-cliff-looking-on-valley-discovery-exploration-hiking-continuous-line-draw-design-illustration-png.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 200px;
+    text-align: center;
+    border: 1px solid black;
+    background-color: bisque;
+}
+.rafting{
+    grid-column: 3/4;
+    grid-row: 3/4;
+    color: orange;
+    background-image: url(https://static.vecteezy.com/system/resources/previews/050/160/526/non_2x/a-cartoon-boy-in-a-raft-on-the-water-free-vector.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 200px;
+    text-align: center;
+    border: 1px solid black;
+    background-color: rgb(28, 146, 32);
+}
+.winter{
+    grid-column: 4/5;
+    grid-row: 3/4;
+    color: orange;
+    background-image: url(https://static.vecteezy.com/system/resources/previews/008/913/772/non_2x/man-with-backpack-hiking-to-the-top-of-mountain-cartoon-illustration-of-climbing-sport-in-winter-season-vector.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 200px;
+    text-align: center;
+    border: 1px solid black;
+    background-color: rgb(30, 98, 113);
+}
+.expectations{
+    grid-column: 2/3;
+    grid-row: 4/5;
+    color: orange;
+    background-image: url(https://sm.ign.com/t/ign_in/video/e/expedition/expeditions-a-mudrunner-game-official-season-one-cave-odysse_g34a.1200.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 200px;
+    text-align: center;
+    border: 1px solid black;
+    background-color: rgb(153, 176, 50);
+}
+.others{
+    grid-column: 3/4;
+    grid-row: 4/5;
+    color: orange;
+    background-image: url(https://previews.123rf.com/images/nikiteev/nikiteev1609/nikiteev160902204/63194172-vector-single-cartoon-backpack-on-white-background.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 200px;
+    text-align: center;
+    border: 1px solid black;
+    background-color: rgb(187, 120, 120);
+}
+main{
+    padding: 20px;
+    text-align: center;
+    color: rgb(12, 12, 124);
+    
+    
+}
+ul{
+    padding-top: 10px;
+    padding-left: 200px;
+    padding-right: 200px;
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+}
